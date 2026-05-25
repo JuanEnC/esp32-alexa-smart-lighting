@@ -1,12 +1,12 @@
-# ESP32 Alexa Smart Lighting 💡
+# ESP32 Alexa Smart Lighting 
 
 > Firmware para un sistema de iluminación inteligente de dos canales basado en ESP32, integrado con Amazon Alexa mediante Sinric Pro para control domótico por voz.
 
-## 📋 Descripción del Proyecto
+##  Descripción del Proyecto
 
 Este repositorio contiene la implementación de software para transformar luminarias convencionales en dispositivos inteligentes (Smart Home). Utilizando un microcontrolador ESP32 y la plataforma Sinric Pro, el sistema establece una conexión segura por WebSockets para recibir comandos de voz desde el ecosistema de Amazon Alexa o desde la aplicación móvil, controlando de manera independiente dos módulos de relevadores.
 
-### ✨ Características Principales
+###  Características Principales
 
 * **Control por Voz:** Integración nativa con Amazon Alexa (y compatible con Google Home vía Sinric Pro).
 * **Gestión Independiente:** Control de dos cargas eléctricas (focos) de manera asíncrona.
@@ -15,7 +15,7 @@ Este repositorio contiene la implementación de software para transformar lumina
 
 ---
 
-## 🛠️ Materiales Necesarios
+##  Materiales Necesarios
 
 * **Microcontrolador:** Placa de desarrollo ESP32 (e.g., NodeMCU-32S, ESP32 DevKitC).
 * **Actuador:** Módulo de Relevadores de 2 canales (Operación a 5V).
@@ -25,7 +25,7 @@ Este repositorio contiene la implementación de software para transformar lumina
 
 ---
 
-## 🔌 Conexiones Físicas (Pinout)
+##  Conexiones Físicas (Pinout)
 
 > [!WARNING]
 > **Peligro de Alto Voltaje:** Este proyecto requiere manipular corriente alterna (110V/220V). Asegúrate de que el circuito esté completamente desconectado de la red eléctrica antes de realizar o modificar cualquier conexión en los relevadores o sockets. Aísla correctamente las terminales.
@@ -42,7 +42,7 @@ Este repositorio contiene la implementación de software para transformar lumina
 
 ---
 
-## ⚙️ Instalación y Configuración
+##  Instalación y Configuración
 
 ### 1. Preparar el Entorno
 
