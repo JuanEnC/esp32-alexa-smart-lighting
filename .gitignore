@@ -1,0 +1,15 @@
+# Arduino IDE build artifacts
+build/
+bin/
+
+# PlatformIO build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Local configuration files (if used in future)
+config_local.h
